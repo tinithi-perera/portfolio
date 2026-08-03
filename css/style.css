@@ -320,3 +320,61 @@ body{
     transform:translateX(10px);
 
 }
+
+.contact-card{
+    background:#1E293B;
+    padding:30px 20px;
+    border-radius:20px;
+    transition:0.3s;
+    height:100%;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(59,130,246,.3);
+}
+
+.contact-card i{
+    font-size:45px;
+    color:#3B82F6;
+}
+
+.contact-card h5{
+    margin-top:15px;
+    font-weight:600;
+}
+
+.contact-card p{
+    color:#94A3B8;
+    margin-bottom:0;
+}
+
+.footer{
+
+    background:#020617;
+
+    padding:40px 0;
+
+}
+
+
+
+.social-links a{
+
+    color:white;
+
+    font-size:25px;
+
+    margin:10px;
+
+    transition:0.3s;
+
+}
+
+
+
+.social-links a:hover{
+
+    color:#3B82F6;
+
+}
