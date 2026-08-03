@@ -1,92 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
-        <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+            <div class="container">
 
-            <!-- Logo -->
-            <a class="navbar-brand fw-bold" href="#">
-                TP<span class="text-primary">.</span>
-            </a>
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="#">
+                    TP<span class="text-primary">.</span>
+                </a>
 
-            <!-- Mobile Menu Button -->
-            <button class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarNav">
+                <!-- Mobile Menu Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
 
-                <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon"></span>
 
-            </button>
+                </button>
 
-            <!-- Navigation Links -->
-            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
 
-                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#education">Education</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#education">Education</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
 
-                    <!-- Theme Button -->
-                    <li class="nav-item ms-lg-3">
-                        <button class="btn btn-outline-light" id="themeBtn">
-                            <i class="bi bi-moon-fill"></i>
-                        </button>
-                    </li>
+                        <!-- Theme Button -->
+                        <li class="nav-item ms-lg-3">
+                            <button class="btn btn-outline-light" id="themeBtn">
+                                <i class="bi bi-moon-fill"></i>
+                            </button>
+                        </li>
 
-                </ul>
+                    </ul>
+
+                </div>
 
             </div>
-
-        </div>
-    </nav>
-</header>
+        </nav>
+    </header>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css\style.css">
 </head>
+
 <body>
     <main>
 
-    <section id="home"></section>
+        <section id="home" class="min-vh-100 d-flex align-items-center">
 
-    <section id="about"></section>
+            <div class="container">
 
-    <section id="skills"></section>
+                <div class="row align-items-center">
 
-    <section id="projects"></section>
+                    <!-- Left Side -->
+                    <div class="col-lg-6">
 
-    <section id="education"></section>
+                        <p class="text-primary fw-semibold">
+                            Hello, I'm
+                        </p>
 
-    <section id="contact"></section>
+                        <h1 class="display-3 fw-bold">
+                            Tinithi Perera
+                        </h1>
 
-</main>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+                        <h3 class="mb-4">
+                            <span id="typing-text"></span>
+                        </h3>
+
+                        <p class="lead text-secondary">
+                            An IT undergraduate passionate about creating modern,
+                            responsive websites and solving real-world problems through technology.
+                        </p>
+
+                        <div class="mt-4">
+
+                            <a href="assets/cv.pdf" class="btn btn-primary btn-lg me-2" download>
+                                Download CV
+                            </a>
+
+                            <a href="#contact" class="btn btn-outline-light btn-lg">
+                                Contact Me
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Right Side -->
+                    <div class="col-lg-6 text-center mt-5 mt-lg-0">
+
+                        <img src="images/profile.jpg" alt="Tinithi Perera" class="img-fluid hero-img">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="about"></section>
+
+        <section id="skills"></section>
+
+        <section id="projects"></section>
+
+        <section id="education"></section>
+
+        <section id="contact"></section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
     <script src="js\github.js"></script>
     <script src="js\script.js"></script>
 </body>
+
 </html>
