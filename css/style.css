@@ -378,3 +378,30 @@ body{
     color:#3B82F6;
 
 }
+
+.github-card{
+    background:#1E293B;
+    border-radius:20px;
+    padding:25px;
+    height:100%;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.github-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(59,130,246,.25);
+}
+
+.github-card h4{
+    color:#3B82F6;
+    margin-bottom:15px;
+}
+
+.github-card p{
+    color:#CBD5E1;
+}
+
+.github-card .btn{
+    width:100%;
+}
