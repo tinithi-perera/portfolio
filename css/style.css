@@ -31,3 +31,41 @@ html {
 body{
     padding-top:75px;
 }
+
+.hero-img{
+
+    width:350px;
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid #3B82F6;
+
+    box-shadow:0 0 30px rgba(59,130,246,.5);
+
+}
+
+.btn{
+
+    border-radius:50px;
+
+}
+
+#home{
+
+    background:
+    linear-gradient(
+    135deg,
+    #0F172A,
+    #1E293B);
+
+}
+
+#typing-text{
+
+    color:#3B82F6;
+    font-weight:600;
+
+}
