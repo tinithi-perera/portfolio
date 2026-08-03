@@ -69,3 +69,254 @@ body{
     font-weight:600;
 
 }
+
+.about-img{
+
+    width:300px;
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+
+.info-card{
+
+    background:#1E293B;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    transition:0.3s;
+
+}
+
+
+.info-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.info-card i{
+
+    font-size:35px;
+
+    color:#3B82F6;
+
+}
+
+
+.info-card h5{
+
+    margin-top:15px;
+
+}
+
+.skill-card{
+
+    background:#1E293B;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    height:100%;
+
+    transition:0.4s;
+
+}
+
+
+.skill-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 10px 30px rgba(59,130,246,0.3);
+
+}
+
+
+
+.skill-card i{
+
+    font-size:45px;
+
+    color:#3B82F6;
+
+}
+
+
+
+.skill-card h5{
+
+    margin:20px 0;
+
+}
+
+
+
+.progress{
+
+    height:10px;
+
+    background:#334155;
+
+    border-radius:20px;
+
+}
+
+
+
+.progress-bar{
+
+    background:#3B82F6;
+
+    border-radius:20px;
+
+}
+
+.coming-card{
+
+    background:#1E293B;
+
+    padding:50px 30px;
+
+    border-radius:25px;
+
+    transition:0.4s;
+
+}
+
+
+.coming-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 15px 35px rgba(59,130,246,0.3);
+
+}
+
+
+
+.icon-box{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#3B82F6;
+
+}
+
+
+
+.icon-box i{
+
+    font-size:45px;
+
+    color:white;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:3px;
+
+    background:#3B82F6;
+
+    top:0;
+
+    bottom:0;
+
+    left:20px;
+
+}
+
+
+
+.timeline-item{
+
+    position:relative;
+
+    margin-bottom:40px;
+
+    padding-left:60px;
+
+}
+
+
+
+.timeline-dot{
+
+    position:absolute;
+
+    left:10px;
+
+    top:5px;
+
+    width:22px;
+
+    height:22px;
+
+    background:#3B82F6;
+
+    border-radius:50%;
+
+}
+
+
+
+.timeline-content{
+
+    background:#1E293B;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    transition:0.3s;
+
+}
+
+
+
+.timeline-content:hover{
+
+    transform:translateX(10px);
+
+}
